@@ -27,7 +27,7 @@
 
   /* light falls from the top right, deepest at the left */
   --sea: radial-gradient(46% 78% at 100% 0%, rgba(3, 162, 140, 0.85), rgba(3, 162, 140, 0) 76%), linear-gradient(100deg, #013f4b 0%, #005868 52%, #00686c 100%);
-  --foil: linear-gradient(174deg, #fdeecb 22%, #ebc88f 78%) 0 0 / 100% 1lh;
+  --foil: linear-gradient(174deg, #fdeecb 22%, #ebc88f 78%);
   --shade: 0 22px 44px -22px rgba(0, 63, 75, 0.5);
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -468,6 +468,7 @@ main { background: radial-gradient(70% 620px at 104% 660px, rgba(3, 162, 140, 0.
 .prices li { display: grid; grid-template-columns: minmax(0, 1fr) 10rem 7.5rem; column-gap: 24px; align-items: baseline; padding: 15px 0; border-bottom: 1px solid var(--line); }
 .prices .item { font: 500 1rem/1.4 var(--display); letter-spacing: 0.02em; }
 .prices .time, .prices .note { color: var(--soft); font-size: 0.9375rem; line-height: 1.5; }
+.prices .time { white-space: nowrap; }
 .prices .note { grid-column: 1; }
 .prices .price { text-align: right; white-space: nowrap; font: 600 1.125rem/1.35 var(--display); color: var(--teal); }
 .prices .price small { margin-right: 0.2em; color: var(--soft); font: 400 0.9375rem/1 var(--body); }
@@ -610,6 +611,9 @@ main { background: radial-gradient(70% 620px at 104% 660px, rgba(3, 162, 140, 0.
   .quick-bar a + a { border-left: 1px solid var(--hair); }
   .quick-bar a:last-child { background: linear-gradient(180deg, #f8e3ba, #dfb473); color: var(--teal-deep); font-weight: 600; }
 }
+
+/* two-line gold headings: the same sheen on each line, where the unit is supported */
+@supports (height: 1lh) { h1, .name, .results h2, .reviews h2, .site-footer h2 { background-size: 100% 1lh; } }
 
 @media print { .below { opacity: 1; translate: none; } }
 @media (prefers-reduced-motion: reduce) {
