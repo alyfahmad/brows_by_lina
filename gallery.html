@@ -2,521 +2,144 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0,maximum-scale=1"
-    />
-
-    <title>Brows & Beauty by Lina</title>
-    <link rel="icon" href="images/brand_logo.png" type="image/icon type" />
-    <!-- Loading third party fonts -->
-    <link href="fonts/font-awesome.min.css" rel="stylesheet" type="text/css" />
-    <link
-      href="fonts/novecento-font/novecento-font.css"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="fonts/webfonts_Playlist-Script/playlist-script-font.css"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <!-- Loading main css file -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gallery | Brows &amp; Beauty by Lina, Wesley Chapel</title>
+    <meta name="description" content="Photos of our microblading, brow lamination, threading, lash lifts, lash extensions, facials and henna in Wesley Chapel, FL." />
+    <link rel="canonical" href="https://www.browsandbeautybylina.com/gallery.html" />
+    <meta name="theme-color" content="#005868" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gallery | Brows &amp; Beauty by Lina, Wesley Chapel" />
+    <meta property="og:description" content="Photos of our microblading, brow lamination, threading, lash lifts, lash extensions, facials and henna in Wesley Chapel, FL." />
+    <meta property="og:url" content="https://www.browsandbeautybylina.com/gallery.html" />
+    <meta property="og:image" content="https://www.browsandbeautybylina.com/images/aboutus/1.jpg" />
+    <link rel="icon" href="images/brand_logo.png" type="image/png" />
+    <link rel="preload" href="fonts/novecento-font/Novecentosanswide-Book-webfont.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="fonts/font-awesome.min.css" />
+    <link rel="stylesheet" href="fonts/novecento-font/novecento-font.css" />
     <link rel="stylesheet" href="style.css" />
-
-    <!--[if lt IE 9]>
-      <script src="js/ie-support/html5.js"></script>
-      <script src="js/ie-support/respond.js"></script>
-    <![endif]-->
+    <script src="js/site.js" defer></script>
   </head>
 
   <body>
-    <div id="site-content">
-      <header class="site-header" id="site-header">
-        <div class="container">
-          <a id="branding">
-            <img
-              src="images/brand_logo.png"
-              alt="Brows & Beauty by Lina"
-              class="logo"
-            />
-            <div class="logo-copy">
-              <h1 class="site-title">Brows & Beauty by Lina</h1>
-              <small class="site-description">Reinvent Yourself</small>
-            </div>
-          </a>
-          <!-- #branding -->
+    <a class="skip-link" href="#main">Skip to content</a>
 
-          <!-- Default snippet for navigation -->
-          <div class="main-navigation">
-            <button type="button" class="menu-toggle" id="menu-toggle">
-              <i class="fa fa-bars"></i>
-            </button>
-            <ul class="menu">
-              <li class="menu-item"><a href="index.html">Home</a></li>
-              <li class="menu-item"><a href="about.html">About</a></li>
-              <li class="menu-item"><a href="service.html">Services</a></li>
-              <li class="menu-item current-menu-item">
-                <a href="gallery.html">Gallery</a>
-              </li>
-              <li class="menu-item"><a href="contact.html">Contact</a></li>
-            </ul>
-            <!-- .menu -->
+    <header class="site-header">
+      <div class="wrap">
+        <a class="branding" href="index.html"><img src="images/brand_logo.png" alt="Brows &amp; Beauty by Lina, home" width="387" height="231" /></a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span></button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          </ul>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="button line" href="https://booksy.com/en-us/499797_brows-and-beauty-by-lina_other_15976_wesley-chapel" target="_blank" rel="noopener">Book now</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="stage banner">
+        <div class="photo"><img src="images/brand/microblading-wide.jpg" alt="Microblading tool drawing fine strokes along a brow" style="object-position: 50% 45%" fetchpriority="high" /></div>
+        <div class="wrap"><h1>Gallery</h1></div>
+      </section>
+
+      <div class="section list">
+        <div class="wrap">
+          <div class="filters" role="group" aria-label="Filter photos">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="brows" aria-pressed="false">Brows</button>
+            <button type="button" data-filter="microblading" aria-pressed="false">Microblading</button>
+            <button type="button" data-filter="lashes" aria-pressed="false">Lashes</button>
+            <button type="button" data-filter="facials" aria-pressed="false">Facials</button>
+            <button type="button" data-filter="henna" aria-pressed="false">Henna</button>
           </div>
-          <!-- .main-navigation -->
-
-          <div class="mobile-navigation"></div>
+          <div class="shots">
+            <a class="shot" data-type="brows" href="images/Gallery/lamination/2.jpg"><img src="images/Gallery/lamination/2.jpg" alt="Laminated brows with a lifted, defined finish" width="954" height="680" loading="lazy" /><span>Brow lamination</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/threading_extension/extension/7.jpg"><img src="images/Gallery/threading_extension/extension/7.jpg" alt="Close-up of eyes with lash extensions" width="526" height="526" loading="lazy" /><span>Lash extensions</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/6.jpg"><img src="images/Gallery/henna/6.jpg" alt="Floral henna with coloured details on a hand" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="microblading" href="images/Gallery/clean/microblading-3.jpg"><img src="images/Gallery/clean/microblading-3.jpg" alt="Brows before and after microblading" width="940" height="684" loading="lazy" /><span>Microblading, before and after</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/threading_extension/extension/3.jpg"><img src="images/Gallery/threading_extension/extension/3.jpg" alt="Eyes with lash extensions above and natural lashes below" width="1440" height="1434" loading="lazy" /><span>Lash extensions</span></a>
+            <a class="shot" data-type="facials" href="images/Gallery/facials/1.jpg"><img src="images/Gallery/facials/1.jpg" alt="Client relaxing with a dark face mask" width="848" height="1136" loading="lazy" /><span>Facial</span></a>
+            <a class="shot" data-type="microblading" href="images/Gallery/clean/microblading-6.jpg"><img src="images/Gallery/clean/microblading-6.jpg" alt="Brows after a one-year microblading touch-up" width="940" height="688" loading="lazy" /><span>Microblading, one-year touch-up</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/1.jpg"><img src="images/Gallery/henna/1.jpg" alt="Henna on the backs of two hands and wrists" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="brows" href="images/Gallery/clean/lamination-1.jpg"><img src="images/Gallery/clean/lamination-1.jpg" alt="Close-up of a laminated brow brushed up and fluffy" width="622" height="740" loading="lazy" /><span>Brow lamination</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/threading_extension/extension/4.jpg"><img src="images/Gallery/threading_extension/extension/4.jpg" alt="Before and after shaped brows and lash extensions" width="1440" height="1440" loading="lazy" /><span>Brows and lash extensions, before and after</span></a>
+            <a class="shot" data-type="microblading" href="images/Gallery/clean/microblading-7.jpg"><img src="images/Gallery/clean/microblading-7.jpg" alt="Brows before and after a microblading correction" width="940" height="746" loading="lazy" /><span>Microblading correction</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/11.jpg"><img src="images/Gallery/henna/11.jpg" alt="Detailed henna across the back of a hand and fingers" width="640" height="1396" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/clean/extensions-5.jpg"><img src="images/Gallery/clean/extensions-5.jpg" alt="Three close-ups of full lash extensions" width="1440" height="1335" loading="lazy" /><span>Lash extensions</span></a>
+            <a class="shot" data-type="microblading" href="images/Gallery/clean/microblading-2.jpg"><img src="images/Gallery/clean/microblading-2.jpg" alt="Brows after microblading, with the before photo inset" width="940" height="660" loading="lazy" /><span>Microblading, before and after</span></a>
+            <a class="shot" data-type="facials" href="images/Gallery/facials/2.jpg"><img src="images/Gallery/facials/2.jpg" alt="Client with a dark face mask and eye pads" width="848" height="1136" loading="lazy" /><span>Facial</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/4.jpg"><img src="images/Gallery/henna/4.jpg" alt="Full-hand henna pattern" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="brows" href="images/Gallery/threading_extension/threading/1.jpg"><img src="images/Gallery/threading_extension/threading/1.jpg" alt="Brow threading in progress" width="960" height="960" loading="lazy" /><span>Threading</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/clean/extensions-2.jpg"><img src="images/Gallery/clean/extensions-2.jpg" alt="Three clients with full lash extensions" width="1284" height="1020" loading="lazy" /><span>Lash extensions</span></a>
+            <a class="shot" data-type="microblading" href="images/Gallery/clean/microblading-4.jpg"><img src="images/Gallery/clean/microblading-4.jpg" alt="Brows before and after microblading" width="940" height="566" loading="lazy" /><span>Microblading, before and after</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/3.jpg"><img src="images/Gallery/henna/3.jpg" alt="Floral henna trailing from wrist to fingertips" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/clean/lash-lift-2.jpg"><img src="images/Gallery/clean/lash-lift-2.jpg" alt="Lifted, tinted lashes beside a shaped brow" width="960" height="850" loading="lazy" /><span>Lash lift and tint</span></a>
+            <a class="shot" data-type="microblading" href="images/Gallery/clean/microblading-5.jpg"><img src="images/Gallery/clean/microblading-5.jpg" alt="Brows mapped before and filled after a first microblading session" width="940" height="682" loading="lazy" /><span>Microblading, first session</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/12.jpg"><img src="images/Gallery/henna/12.jpg" alt="Two henna flowers on the back of a hand" width="960" height="720" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/threading_extension/extension/1.jpg"><img src="images/Gallery/threading_extension/extension/1.jpg" alt="Three clients with lash extensions" width="1262" height="1046" loading="lazy" /><span>Lash extensions</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/2.jpg"><img src="images/Gallery/henna/2.jpg" alt="Henna flower and vine on a wrist" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/clean/extensions-6.jpg"><img src="images/Gallery/clean/extensions-6.jpg" alt="Three sets of lash extensions" width="1284" height="852" loading="lazy" /><span>Lash extensions</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/5.jpg"><img src="images/Gallery/henna/5.jpg" alt="Three hands with finished henna" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/7.jpg"><img src="images/Gallery/henna/7.jpg" alt="Henna flowers across the back of a hand" width="960" height="720" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/10.jpg"><img src="images/Gallery/henna/10.jpg" alt="Henna with red and gold accents" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/8.jpg"><img src="images/Gallery/henna/8.jpg" alt="Group of hands with finished henna" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+            <a class="shot" data-type="microblading" href="images/Gallery/clean/microblading-1.jpg"><img src="images/Gallery/clean/microblading-1.jpg" alt="Brow before, above, and after a first microblading session, below" width="470" height="580" loading="lazy" /><span>Microblading, first session</span></a>
+            <a class="shot" data-type="lashes" href="images/Gallery/lash_lift/1.jpg"><img src="images/Gallery/lash_lift/1.jpg" alt="Lashes before and after a lift and tint" width="960" height="1149" loading="lazy" /><span>Lash lift and tint, before and after</span></a>
+            <a class="shot" data-type="henna" href="images/Gallery/henna/9.jpg"><img src="images/Gallery/henna/9.jpg" alt="Smiling young client showing a henna design" width="720" height="960" loading="lazy" /><span>Henna</span></a>
+          </div>
+          <p class="after"><a class="textlink" href="https://www.instagram.com/browsandbeautybylina/" target="_blank" rel="noopener">More on Instagram</a></p>
         </div>
-      </header>
+      </div>
 
-      <main class="main-content">
-        <div class="page">
-          <div class="container">
-            <div class="text-center">
-              <div class="filter-links filterable-nav">
-                <select class="mobile-filter">
-                  <option value="*">Show all</option>
-                  <option value=".microblading">microblading</option>
-                  <option value=".threading_extension">
-                    threading & extension
-                  </option>
-                  <option value=".facials">facials</option>
-                  <option value=".henna">henna</option>
-                  <option value=".makeup">makeup</option>
-                </select>
-                <a href="#" class="current wow fadeInRight" data-filter="*"
-                  >Show all</a
-                >
-                <a
-                  href="#"
-                  class="wow fadeInRight"
-                  data-wow-delay=".4s"
-                  data-filter=".microblading"
-                  >microblading</a
-                >
-                <a
-                  href="#"
-                  class="wow fadeInRight"
-                  data-wow-delay=".2s"
-                  data-filter=".threading_extension"
-                  >threading & extension</a
-                >
-                <a
-                  href="#"
-                  class="wow fadeInRight"
-                  data-wow-delay=".6s"
-                  data-filter=".facials"
-                  >facials</a
-                >
-                <a
-                  href="#"
-                  class="wow fadeInRight"
-                  data-wow-delay=".8s"
-                  data-filter=".henna"
-                  >henna</a
-                >
-                <a
-                  href="#"
-                  class="wow fadeInRight"
-                  data-wow-delay="1s"
-                  data-filter=".makeup"
-                  >makeup</a
-                >
-              </div>
-            </div>
+      <dialog class="lightbox" aria-label="Photo viewer">
+        <figure><img src="images/brand_logo.png" alt="" /><figcaption></figcaption></figure>
+        <button class="prev" type="button" aria-label="Previous photo"><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
+        <button class="next" type="button" aria-label="Next photo"><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+        <button class="close" type="button" aria-label="Close"><i class="fa fa-times" aria-hidden="true"></i></button>
+      </dialog>
+    </main>
 
-            <div class="filterable-items">
-              <div class="gallery-item filterable-item microblading">
-                <a href="images/Gallery/microblading/1.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/microblading/1.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Microblading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/extension/7.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/extension/7.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyelash extension</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item microblading">
-                <a href="images/Gallery/microblading/2.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/microblading/2.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Microblading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item microblading">
-                <a href="images/Gallery/microblading/3.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/microblading/3.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Microblading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item facials">
-                <a href="images/Gallery/facials/1.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/facials/1.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Facial</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/threading/1.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/threading/1.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyebrow threading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/1.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/1.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/extension/1.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/extension/1.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyelash extension</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/2.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/2.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/3.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/3.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item facials">
-                <a href="images/Gallery/facials/2.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/facials/2.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Facial</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/extension/2.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/extension/2.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyelash extension</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/4.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/4.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/extension/3.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/extension/3.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyelash extension</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item microblading">
-                <a href="images/Gallery/microblading/4.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/microblading/4.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Microblading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/5.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/5.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/extension/4.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/extension/4.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyelash extension</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item microblading">
-                <a href="images/Gallery/microblading/5.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/microblading/5.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Microblading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/9.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/9.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/6.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/6.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/extension/5.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/extension/5.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyelash extension</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/7.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/7.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item henna">
-                <a href="images/Gallery/henna/8.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/henna/8.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Henna Tattoo</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-
-              <div class="gallery-item filterable-item threading_extension">
-                <a href="images/Gallery/threading_extension/extension/6.jpg">
-                  <figure class="featured-image">
-                    <img
-                      src="images/Gallery/threading_extension/extension/6.jpg"
-                      alt=""
-                    />
-                    <figcaption>
-                      <h2 class="gallery-title">Eyelash extension</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item microblading">
-                <a href="images/Gallery/microblading/6.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/microblading/6.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Microblading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-              <div class="gallery-item filterable-item microblading">
-                <a href="images/Gallery/microblading/7.jpg">
-                  <figure class="featured-image">
-                    <img src="images/Gallery/microblading/7.jpg" alt="" />
-                    <figcaption>
-                      <h2 class="gallery-title">Microblading</h2>
-                      <!-- <p>Maecenas dictum suscipit</p> -->
-                    </figcaption>
-                  </figure>
-                </a>
-              </div>
-            </div>
-          </div>
+    <footer class="site-footer">
+      <div class="wrap">
+        <h2>Visit the studio</h2>
+        <div class="visit">
+          <address>
+              <p><a href="https://g.page/BrowsandBeautybyLina?share" target="_blank" rel="noopener">The Radiance Studios<br />3902 Flatiron Loop, Unit 102<br />Wesley Chapel, FL 33544</a></p>
+              <p class="tel"><a href="tel:+18132706621">(813) 270-6621</a> <a href="tel:+18139846666">(813) 984-6666</a></p>
+              <p><a href="mailto:browsandbeautybylina@gmail.com">browsandbeautybylina@gmail.com</a></p>
+            </address>
+          <table class="hours">
+              <caption class="visually-hidden">Opening hours</caption>
+              <tbody>
+                <tr data-day="Monday"><th scope="row">Monday</th><td>11 AM – 7 PM</td></tr>
+                <tr data-day="Tuesday Wednesday Thursday"><th scope="row">Tuesday – Thursday</th><td>10:30 AM – 7 PM</td></tr>
+                <tr data-day="Friday"><th scope="row">Friday</th><td>10 AM – 7 PM</td></tr>
+                <tr data-day="Saturday"><th scope="row">Saturday</th><td>10 AM – 6 PM</td></tr>
+                <tr data-day="Sunday"><th scope="row">Sunday</th><td>12 PM – 5 PM</td></tr>
+              </tbody>
+            </table>
         </div>
-      </main>
-
-      <footer class="site-footer">
-        <div class="container">
-          <div class="row">
-            <div class="col-md-4">
-              <div class="widget contact-widget">
-                <h3 class="widget-title">Contact</h3>
-                <div class="contact-info">
-                  <address>
-                    <img src="images/icon-map-small.png" class="icon" />
-                    <a
-                      href="https://g.page/BrowsandBeautybyLina?share"
-                      target="_blank"
-                      ><strong>Brows & Beauty by Lina</strong> 3902 Flatiron
-                      Loop (Unit 102), Wesley Chapel, Florida</a
-                    >
-                  </address>
-                  <a href="mailto:browsandbeautybylina@gmail.com" class="mail"
-                    ><img
-                      src="images/icon-envelope-small.png"
-                      class="icon"
-                    />browsandbeautybylina@gmail.com</a
-                  >
-                  <a href="tel:(813)2706621" class="phone"
-                    ><img
-                      src="images/icon-phone-small.png"
-                      class="icon"
-                    />(813)2706621</a
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4"></div>
-            <div class="col-md-4">
-              <div class="widget">
-                <h3 class="widget-title">Social Media</h3>
-                <p>Like us on hennabook & Instagram @BrowsnBeautybyLina</p>
-                <div class="social-links">
-                  <a
-                    href="https://www.hennabook.com/BrowsandBeautybyLina/"
-                    target="_blank"
-                    ><i class="fa fa-facebook"></i
-                  ></a>
-                  <a
-                    href="https://www.instagram.com/browsandbeautybylina/"
-                    target="_blank"
-                    ><i class="fa fa-instagram"></i
-                  ></a>
-                  <!-- <a href="#"><i class="fa fa-google-plus"></i></a> -->
-                  <!-- <a href="#"><i class="fa fa-pinterest"></i></a> -->
-                </div>
-              </div>
-            </div>
-            <!-- <div class="col-md-6">
-							<div class="widget">
-								<h3 class="widget-title">Newsletter</h3>
-								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Provident et praesentium </p>
-								<form action="#" class="subscribe-form">
-									<input type="email" placeholder="Enter our email...">
-									<input type="submit" value="Sign up">
-								</form>
-							</div>
-						</div> -->
-          </div>
-
-          <div class="colophon">
-            <p>© 2022 Brows & Beauty by Lina.</p>
-          </div>
+        <div class="colophon">
+          <p>© 2026 Brows &amp; Beauty by Lina</p>
+          <ul class="social">
+            <li><a href="https://www.instagram.com/browsandbeautybylina/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 1.9a3.6 3.6 0 0 0-3.6 3.6v9a3.6 3.6 0 0 0 3.6 3.6h9a3.6 3.6 0 0 0 3.6-3.6v-9a3.6 3.6 0 0 0-3.6-3.6zM12 6.9a5.1 5.1 0 1 1 0 10.2 5.1 5.1 0 0 1 0-10.2zm0 1.9a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.3-3.3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a></li>
+            <li><a href="https://www.facebook.com/BrowsandBeautybyLina/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.28-1.73 1.76-1.73z"/></svg></a></li>
+            <li><a href="https://www.tiktok.com/@browsandbeautybylina" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+          </ul>
         </div>
-      </footer>
+      </div>
+    </footer>
+
+    <div class="quick-bar">
+      <a href="tel:+18132706621">Call</a>
+      <a href="sms:+18132706621">Text</a>
+      <a href="https://booksy.com/en-us/499797_brows-and-beauty-by-lina_other_15976_wesley-chapel" target="_blank" rel="noopener">Book now</a>
     </div>
-
-    <script src="js/jquery-1.11.1.min.js"></script>
-    <script src="js/plugins.js"></script>
-    <script src="js/app.js"></script>
-    <script src="scroll.js"></script>
   </body>
 </html>

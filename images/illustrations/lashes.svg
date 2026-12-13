@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b7377"/><stop offset=".55" stop-color="#4fb3a6"/><stop offset="1" stop-color="#b5e3d9"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d7ba"/><stop offset="1" stop-color="#dfa97f"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e2b8"/><stop offset="1" stop-color="#cd9850"/></linearGradient>
+    <linearGradient id="towel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe9e3"/></linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#ecdcc0"/></linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00616c"/><stop offset="1" stop-color="#01363f"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><circle cx="120" cy="120" r="112"/></clipPath>
+  </defs>
+  <style>
+    .l{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .sway{animation:sway 6s ease-in-out infinite alternate;transform-origin:120px 62px}
+    .bob{animation:bob 5s ease-in-out infinite alternate}
+    .rise{animation:rise 9s linear infinite}
+    .glint{animation:glint 5s ease-in-out infinite alternate}
+    .draw{stroke-dasharray:40 80;animation:draw 8s ease-in-out -4s infinite alternate}
+    @keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+    @keyframes bob{from{transform:translate(0,0)}to{transform:translate(5px,-6px)}}
+    @keyframes rise{0%{transform:translateY(16px);opacity:0}25%{opacity:.9}80%{opacity:.7}100%{transform:translateY(-34px);opacity:0}}
+    @keyframes glint{from{opacity:.72}to{opacity:1}}
+    @keyframes draw{0%,8%{stroke-dashoffset:43}70%,100%{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="240" height="240" fill="url(#bg)"/>
+    <circle cx="70" cy="60" r="110" fill="url(#glow)"/>
+    <path d="M30 112C62 46 178 44 212 116 172 168 74 166 30 112Z" fill="url(#skin)"/>
+    <path class="l" d="M52 98C86 62 156 62 190 100" stroke="#c98c66" stroke-width="3" opacity=".75"/>
+    <path d="M30 112C74 166 172 168 212 116 170 158 76 156 30 112Z" fill="#c98c66" opacity=".35"/>
+    <g class="l" stroke="#01292f"><path d="M30 112C74 166 172 168 212 116" stroke-width="6"/>
+      <path stroke-width="4.6" d="M42 125Q32 138 18 138M56 136Q48 154 32 158M71 144Q66 165 51 173M87 149Q85 172 73 183M104 152Q105 176 96 189M121 153Q125 178 120 192M138 152Q146 175 144 189M155 149Q167 169 168 183M171 143Q187 160 191 172M186 135Q204 148 211 157M200 126Q217 134 227 138"/></g>
+    <g fill="#fbe3b4"><path class="glint" d="M186 40l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path class="glint" style="animation-delay:-3s" d="M50 34l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+  </g>
+</svg>

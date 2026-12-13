@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b7377"/><stop offset=".55" stop-color="#4fb3a6"/><stop offset="1" stop-color="#b5e3d9"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d7ba"/><stop offset="1" stop-color="#dfa97f"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e2b8"/><stop offset="1" stop-color="#cd9850"/></linearGradient>
+    <linearGradient id="towel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe9e3"/></linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#ecdcc0"/></linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00616c"/><stop offset="1" stop-color="#01363f"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><circle cx="120" cy="120" r="112"/></clipPath>
+  </defs>
+  <style>
+    .l{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .sway{animation:sway 6s ease-in-out infinite alternate;transform-origin:120px 62px}
+    .bob{animation:bob 5s ease-in-out infinite alternate}
+    .rise{animation:rise 9s linear infinite}
+    .glint{animation:glint 5s ease-in-out infinite alternate}
+    .draw{stroke-dasharray:40 80;animation:draw 8s ease-in-out -4s infinite alternate}
+    @keyframes sway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+    @keyframes bob{from{transform:translate(0,0)}to{transform:translate(5px,-6px)}}
+    @keyframes rise{0%{transform:translateY(16px);opacity:0}25%{opacity:.9}80%{opacity:.7}100%{transform:translateY(-34px);opacity:0}}
+    @keyframes glint{from{opacity:.72}to{opacity:1}}
+    @keyframes draw{0%,8%{stroke-dashoffset:43}70%,100%{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="240" height="240" fill="url(#bg)"/>
+    <circle cx="80" cy="70" r="120" fill="url(#glow)"/>
+    <path d="M52 244C54 204 90 196 105 186V150H135V186C150 196 186 204 188 244Z" fill="url(#skin)"/>
+    <path d="M105 160Q120 178 135 160V172Q120 188 105 172Z" fill="#c98c66" opacity=".45"/>
+    <path d="M84 112C84 84 98 72 120 72S156 84 156 112C156 144 140 166 120 166S84 144 84 112Z" fill="url(#skin)"/>
+    <ellipse cx="98" cy="136" rx="9" ry="6" fill="#e08a74" opacity=".35"/><ellipse cx="142" cy="136" rx="9" ry="6" fill="#e08a74" opacity=".35"/>
+    <g class="l" stroke="#4a2e24"><path d="M95 121q8 7 17 1M128 122q9 6 17-1" stroke-width="3"/><path d="M93 109q9-6 19-2M128 107q10-4 19 2" stroke-width="3.2"/><path d="M120 124q-4 11 1 14" stroke="#c48660" stroke-width="2.4"/></g>
+    <path d="M110 149q5-4 10-1 5-3 10 1-10 9-20 0z" fill="#c4675a"/>
+    <path d="M60 244C66 222 96 214 120 224 144 214 174 222 180 244Z" fill="url(#towel)"/>
+    <path d="M78 110C64 92 62 66 80 48 96 30 144 28 160 46 180 64 178 92 162 110 158 96 142 88 120 88S82 96 78 110Z" fill="url(#towel)"/>
+    <path d="M76 112C78 94 96 84 120 84S162 94 164 112C152 98 138 94 120 94S88 98 76 112Z" fill="#fff"/>
+    <path d="M106 86C100 70 108 52 122 46 138 52 142 70 134 86 124 92 114 92 106 86Z" fill="#fff"/>
+    <path class="l" d="M113 84C109 72 113 60 121 53M124 87C126 74 126 62 123 52M70 82C76 66 88 54 102 50M74 98C80 82 92 72 102 68M170 82C164 66 152 54 138 49M166 98C160 82 148 72 139 68M84 60C92 50 102 45 112 44M156 58C150 50 142 46 132 44" stroke="#8fc4bb" stroke-width="2.4"/>
+    <g fill="#fffaf0"><circle class="rise" cx="44" cy="120" r="7"/><circle class="rise" style="animation-delay:-3s" cx="200" cy="104" r="9"/><circle class="rise" style="animation-delay:-6s" cx="56" cy="78" r="4.5"/><circle class="rise" style="animation-delay:-4.5s" cx="188" cy="64" r="5"/><circle class="rise" style="animation-delay:-1.5s" cx="204" cy="150" r="5"/></g>
+  </g>
+</svg>

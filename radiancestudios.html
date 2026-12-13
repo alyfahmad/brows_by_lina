@@ -2,340 +2,116 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0,maximum-scale=1"
-    />
-
-    <title>Brows & Beauty by Lina</title>
-    <link rel="icon" href="images/brand_logo.png" type="image/icon type" />
-    <!-- Loading third party fonts -->
-    <link href="fonts/font-awesome.min.css" rel="stylesheet" type="text/css" />
-    <link
-      href="fonts/novecento-font/novecento-font.css"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="fonts/webfonts_Playlist-Script/playlist-script-font.css"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <!-- Loading main css file -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Radiance Studios | Salon Suites for Rent in Wesley Chapel, FL</title>
+    <meta name="description" content="Boutique salon suites for rent in Wesley Chapel, FL. 24/7 access, utilities and amenities included. Contact us to schedule a tour." />
+    <link rel="canonical" href="https://www.browsandbeautybylina.com/radiancestudios.html" />
+    <meta name="theme-color" content="#005868" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Radiance Studios | Salon Suites for Rent in Wesley Chapel, FL" />
+    <meta property="og:description" content="Boutique salon suites for rent in Wesley Chapel, FL. 24/7 access, utilities and amenities included. Contact us to schedule a tour." />
+    <meta property="og:url" content="https://www.browsandbeautybylina.com/radiancestudios.html" />
+    <meta property="og:image" content="https://www.browsandbeautybylina.com/images/aboutus/1.jpg" />
+    <link rel="icon" href="images/brand_logo.png" type="image/png" />
+    <link rel="preload" href="fonts/novecento-font/Novecentosanswide-Book-webfont.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="fonts/font-awesome.min.css" />
+    <link rel="stylesheet" href="fonts/novecento-font/novecento-font.css" />
     <link rel="stylesheet" href="style.css" />
-
-    <!--[if lt IE 9]>
-      <script src="js/ie-support/html5.js"></script>
-      <script src="js/ie-support/respond.js"></script>
-    <![endif]-->
-    <!-- <script src="email.js"></script> -->
-    <script
-      type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
-    ></script>
-    <script type="text/javascript">
-      (function () {
-        emailjs.init("7ls06xgsuFfcwvvbJ");
-      })();
-    </script>
-    <script type="text/javascript">
-      window.onload = function () {
-        document
-          .getElementById("contact-form")
-          .addEventListener("submit", function (event) {
-            event.preventDefault();
-            // generate a five digit number for the contact_number variable
-            // this.contact_number.value = Math.random() * 100000 | 0;
-            // these IDs from the previous steps
-            emailjs.sendForm("service_u5kfwip", "template_3goia77", this).then(
-              function () {
-                document.getElementById("from_name").value = "";
-                document.getElementById("email").value = "";
-                document.getElementById("phone").value = "";
-                document.getElementById("message").value = "";
-                alert("Message sent successfully");
-              },
-              function (error) {
-                alert("Something went wrong! Please try again later.");
-              }
-            );
-          });
-      };
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js" defer></script>
+    <script src="js/site.js" defer></script>
   </head>
 
   <body>
-    <div id="site-content">
-      <header class="site-header" id="site-header">
-        <div class="container">
-          <a id="branding">
-            <img
-              src="images/brand_logo.png"
-              alt="Brows & Beauty by Lina"
-              class="logo"
-            />
-            <div class="logo-copy">
-              <h1 class="site-title">Brows & Beauty by Lina</h1>
-              <small class="site-description">Reinvent Yourself</small>
-            </div>
-          </a>
-          <!-- #branding -->
+    <a class="skip-link" href="#main">Skip to content</a>
 
-          <!-- Default snippet for navigation -->
-          <div class="main-navigation">
-            <button type="button" class="menu-toggle" id="menu-toggle">
-              <i class="fa fa-bars"></i>
-            </button>
-            <ul class="menu">
-              <li class="menu-item"><a href="index.html">Home</a></li>
-              <li class="menu-item"><a href="about.html">About</a></li>
-              <li class="menu-item"><a href="service.html">Services</a></li>
-              <li class="menu-item"><a href="gallery.html">Gallery</a></li>
-              <li class="menu-item">
-                <a href="contact.html">Contact</a>
-              </li>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="branding" href="index.html"><img src="images/brand_logo.png" alt="Brows &amp; Beauty by Lina, home" width="387" height="231" /></a>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span></button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="button line" href="https://booksy.com/en-us/499797_brows-and-beauty-by-lina_other_15976_wesley-chapel" target="_blank" rel="noopener">Book now</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="stage banner">
+        <div class="photo"><img src="images/brand/studio.jpg" alt="Suite with round mirrors and salon chairs" style="object-position: 50% 40%" fetchpriority="high" /></div>
+        <div class="wrap"><h1>The Radiance Studios</h1></div>
+      </section>
+
+      <section class="section">
+        <div class="wrap split">
+          <div>
+            <h2>Salon suites for rent in Wesley Chapel</h2>
+            <p>Looking for a new location for your beauty business, or ready to start your own? We have suites in various sizes for skincare, waxing, hair and more.</p>
+            <ul class="plain">
+              <li>24/7 access</li>
+              <li>Utilities and amenities included</li>
+              <li>Various suite sizes</li>
             </ul>
-            <!-- .menu -->
+            <p>Our founders are beauty professionals who understand the struggles of running your own business, and they're here to help guide you.</p>
+            <h2>Tours</h2>
+            <address>
+              <p><a href="tel:+18132706621">(813) 270-6621</a><br /><a href="tel:+18139846666">(813) 984-6666</a></p>
+              <p><a href="https://www.instagram.com/theradiancestudios/" target="_blank" rel="noopener">@theradiancestudios</a></p>
+            </address>
           </div>
-          <!-- .main-navigation -->
-
-          <div class="mobile-navigation"></div>
+          <form class="form" id="contact-form">
+            <div class="field"><label for="from_name">Name</label><input type="text" name="from_name" id="from_name" autocomplete="name" required /></div>
+            <div class="field"><label for="phone">Phone</label><input type="tel" name="phone" id="phone" autocomplete="tel" required /></div>
+            <div class="field"><label for="email">Email (optional)</label><input type="email" name="email" id="email" autocomplete="email" /></div>
+            <div class="field"><label for="message">Message (optional)</label><textarea name="message" id="message"></textarea></div>
+            <button class="button" type="submit">Send message</button>
+            <p class="form-status" role="status"></p>
+          </form>
         </div>
-      </header>
+      </section>
 
-      <main class="main-content">
-        <div class="page">
-          <div class="container">
-            <div class="row">
-              <div class="col-md-6">
-                <p>
-                  𝐋𝐨𝐨𝐤𝐢𝐧𝐠 𝐟𝐨𝐫 𝐚 𝐧𝐞𝐰 𝐥𝐨𝐜𝐚𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐲𝐨𝐮𝐫 𝐛𝐞𝐚𝐮𝐭𝐲 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬? <br />
-                  𝐖𝐚𝐧𝐭 𝐭𝐨 𝐬𝐭𝐚𝐫𝐭 𝐲𝐨𝐮𝐫 𝐨𝐰𝐧 𝐛𝐞𝐚𝐮𝐭𝐲 𝐛𝐮𝐬𝐢𝐧𝐞𝐬𝐬? <br />
-                  Wesley Chapel beauty & wellness professionals it's time to be
-                  your own boss! <br />
-                  And we are here to help...<br />
-                  𝐖𝐞 𝐡𝐚𝐯𝐞 𝐛𝐫𝐚𝐧𝐝 𝐧𝐞𝐰 𝐥𝐮𝐱𝐞 𝐬𝐮𝐢𝐭𝐞𝐬 𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞, 𝐢𝐧 𝐭𝐡𝐞 𝐖𝐞𝐬𝐥𝐞𝐲 𝐂𝐡𝐚𝐩𝐞𝐥
-                  𝐚𝐫𝐞𝐚. <br />
-                  ✨24/7 access <br />
-                  ✨Utilities & Amenities included <br />
-                  Our founders are beauty professionals who understand the
-                  struggles of running your own business and are here to help
-                  guide you on this journey. <br />
-                  Contact us for more information & to schedule a tour of the
-                  suites.
-                  <br />contact us at 8132706621 or 8139846666
-                </p>
-              </div>
-              <div class="col-md-6">
-                <!-- <form action="#" tyoe="contat-form" class="contact-form">
-									<input type="text" name="from_name" id="from_name" placeholder="Name *" required>
-									<input type="email" name="email" id="email" placeholder="Email" >
-									<input type="phone" name="phone" id="phone" placeholder="Phone *" required>
-									<textarea name="message" id="message" placeholder="Message"></textarea>
-									<div class="text-right">
-										<button class="button large" type="submit" onclick="sendMail()">Send Message</button>
-									</div>
-								</form> -->
-                <!-- <form onsubmit="sendMail()" type="contact-form" class="contact-form">
-									<input type="text" name="from_name" id="from_name" placeholder="Name *" required>
-									<input type="email" name="email" id="email" placeholder="Email" >
-									<input type="phone" name="phone" id="phone" placeholder="Phone *" required>
-									<textarea name="message" id="message" placeholder="Message"></textarea>
-									<div class="text-right">
-										<input type="submit" class="button large" value="Send Message">
-									</div>
-								</form> -->
-                <form id="contact-form" class="contact-form">
-                  <input
-                    type="text"
-                    name="from_name"
-                    id="from_name"
-                    placeholder="Name *"
-                    required
-                  />
-                  <input
-                    type="email"
-                    name="email"
-                    id="email"
-                    placeholder="Email"
-                  />
-                  <input
-                    type="phone"
-                    name="phone"
-                    id="phone"
-                    placeholder="Phone *"
-                    required
-                  />
-                  <textarea
-                    name="message"
-                    id="message"
-                    placeholder="Message"
-                  ></textarea>
-                  <div class="text-right">
-                    <input
-                      type="submit"
-                      class="rad-button medium"
-                      value="Send Message"
-                    />
-                  </div>
-                </form>
-              </div>
-            </div>
-            <!-- <div class="row">
-              <div class="col-md-12">
-                <div class="hero hero-slider">
-                  <ul class="slides">
-                    <li
-                      class="radiance-list"
-                      style="
-                        background-image: url('images/radiance_studios/3.jpg');
-                      "
-                    ></li>
-                    <li
-                      class="radiance-list"
-                      style="
-                        background-image: url('images/radiance_studios/1.jpg');
-                      "
-                    ></li>
-                    <li
-                      class="radiance-list"
-                      style="
-                        background-image: url('images/radiance_studios/4.jpg');
-                      "
-                    ></li>
-                    <li
-                      class="radiance-list"
-                      style="
-                        background-image: url('images/radiance_studios/2.jpg');
-                      "
-                    ></li>
-                    <li
-                      class="radiance-list"
-                      style="
-                        background-image: url('images/radiance_studios/5.png');
-                      "
-                    ></li>
-                  </ul>
-                </div>
-              </div>
-            </div> -->
-            <div class="row">
-              <div class="col-md-6">
-                <div class="gallery-item">
-                  <a href="images/radiance_studios/3.jpg">
-                    <figure class="featured-image">
-                      <img src="images/radiance_studios/3.jpg" alt="" />
-                    </figure>
-                  </a>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="gallery-item">
-                  <a href="images/radiance_studios/1.jpg">
-                    <figure class="featured-image">
-                      <img src="images/radiance_studios/1.jpg" alt="" />
-                    </figure>
-                  </a>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="gallery-item">
-                  <a href="images/radiance_studios/4.jpg">
-                    <figure class="featured-image">
-                      <img src="images/radiance_studios/4.jpg" alt="" />
-                    </figure>
-                  </a>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="gallery-item">
-                  <a href="images/radiance_studios/2.jpg">
-                    <figure class="featured-image">
-                      <img src="images/radiance_studios/2.jpg" alt="" />
-                    </figure>
-                  </a>
-                </div>
-              </div>
-            </div>
+      <section class="section">
+        <div class="wrap">
+          <div class="beside"><h2>The suites</h2></div>
+          <div class="photos">
+            <img style="--r: 1.194" src="images/radiance_studios/4.jpg" alt="Suite with round mirrors, salon chairs and counter space" loading="lazy" />
+            <img style="--r: 1.27" src="images/radiance_studios/suites/1.jpg" alt="Suite with a long counter, salon chairs and a gold-framed mirror" loading="lazy" />
+          </div>
+          <div class="photos five">
+            <img style="--r: 0.75" src="images/radiance_studios/suites/2.jpg" alt="Treatment suite with a bed, cabinets and armchair" loading="lazy" />
+            <img style="--r: 0.7" src="images/radiance_studios/suites/3.jpg" alt="Bright suite with glass door, styling chair and wash basin" loading="lazy" />
+            <img style="--r: 0.75" src="images/radiance_studios/suites/4.jpg" alt="Unfurnished suite with a window" loading="lazy" />
+            <img style="--r: 0.746" src="images/radiance_studios/suites/5.jpg" alt="Suite with a wash basin, mirror and shelving" loading="lazy" />
+            <img style="--r: 0.75" src="images/radiance_studios/1.jpg" alt="Shared waiting area with armchairs and wood floors" loading="lazy" />
           </div>
         </div>
-      </main>
-      <footer class="site-footer">
-        <div class="container">
-          <div class="row">
-            <div class="col-md-4">
-              <div class="widget contact-widget">
-                <h3 class="widget-title">Contact</h3>
-                <div class="contact-info">
-                  <address>
-                    <img src="images/icon-map-small.png" class="icon" />
-                    <a
-                      href="https://g.page/BrowsandBeautybyLina?share"
-                      target="_blank"
-                      ><strong>Brows & Beauty by Lina</strong> 3902 Flatiron
-                      Loop (Unit 102), Wesley Chapel, Florida</a
-                    >
-                  </address>
-                  <a href="mailto:browsandbeautybylina@gmail.com" class="mail"
-                    ><img
-                      src="images/icon-envelope-small.png"
-                      class="icon"
-                    />browsandbeautybylina@gmail.com</a
-                  >
-                  <a href="tel:(813)2706621" class="phone"
-                    ><img
-                      src="images/icon-phone-small.png"
-                      class="icon"
-                    />(813)2706621</a
-                  >
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4"></div>
-            <div class="col-md-4">
-              <div class="widget">
-                <h3 class="widget-title">Social Media</h3>
-                <p>Like us on Facebook & Instagram @BrowsnBeautybyLina</p>
-                <div class="social-links">
-                  <a
-                    href="https://www.facebook.com/BrowsandBeautybyLina/"
-                    target="_blank"
-                    ><i class="fa fa-facebook"></i
-                  ></a>
-                  <a
-                    href="https://www.instagram.com/browsandbeautybylina/"
-                    target="_blank"
-                    ><i class="fa fa-instagram"></i
-                  ></a>
-                  <!-- <a href="#"><i class="fa fa-google-plus"></i></a> -->
-                  <!-- <a href="#"><i class="fa fa-pinterest"></i></a> -->
-                </div>
-              </div>
-            </div>
-            <!-- <div class="col-md-6">
-							<div class="widget">
-								<h3 class="widget-title">Newsletter</h3>
-								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Provident et praesentium </p>
-								<form action="#" class="subscribe-form">
-									<input type="email" placeholder="Enter our email...">
-									<input type="submit" value="Sign up">
-								</form>
-							</div>
-						</div> -->
-          </div>
+      </section>
+    </main>
 
-          <div class="colophon">
-            <p>© 2022 Brows & Beauty by Lina.</p>
-          </div>
+    <footer class="site-footer slim">
+      <div class="wrap">
+        <div class="colophon">
+          <p>© 2026 Brows &amp; Beauty by Lina</p>
+          <ul class="social">
+            <li><a href="https://www.instagram.com/browsandbeautybylina/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 1.9a3.6 3.6 0 0 0-3.6 3.6v9a3.6 3.6 0 0 0 3.6 3.6h9a3.6 3.6 0 0 0 3.6-3.6v-9a3.6 3.6 0 0 0-3.6-3.6zM12 6.9a5.1 5.1 0 1 1 0 10.2 5.1 5.1 0 0 1 0-10.2zm0 1.9a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.3-3.3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a></li>
+            <li><a href="https://www.facebook.com/BrowsandBeautybyLina/" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V7.05c0-1.05.28-1.73 1.76-1.73z"/></svg></a></li>
+            <li><a href="https://www.tiktok.com/@browsandbeautybylina" aria-label="TikTok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+          </ul>
         </div>
-      </footer>
+      </div>
+    </footer>
+
+    <div class="quick-bar">
+      <a href="tel:+18132706621">Call</a>
+      <a href="sms:+18132706621">Text</a>
+      <a href="https://booksy.com/en-us/499797_brows-and-beauty-by-lina_other_15976_wesley-chapel" target="_blank" rel="noopener">Book now</a>
     </div>
-
-    <script src="js/jquery-1.11.1.min.js"></script>
-    <script src="http://maps.google.com/maps/api/js?sensor=false&amp;language=en"></script>
-    <script src="js/plugins.js"></script>
-    <script src="js/app.js"></script>
-    <script src="scroll.js"></script>
   </body>
 </html>
